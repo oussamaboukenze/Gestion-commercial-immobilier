@@ -19,6 +19,17 @@ Flutter ──────┘   (JWT Keycloak)      └─ postvente :8085     a
                   discovery :8761 (Eureka) · PostgreSQL · RabbitMQ · Keycloak :8180
 ```
 
+## Aperçu
+
+| Tableau de bord | Projets & lots |
+|---|---|
+| ![Tableau de bord](docs/captures/01-tableau-de-bord.jpg) | ![Projets et lots](docs/captures/02-projets-lots.jpg) |
+| **Réservations** | **Encaissements** |
+| ![Réservations](docs/captures/03-reservations.jpg) | ![Encaissements](docs/captures/04-encaissements.jpg) |
+
+> Captures du back-office React avec des données de démonstration.
+> GECIMMO est la refonte en microservices de l'application PHP développée pendant mon stage chez TGCC Immobilier (2023).
+
 ## Démarrage rapide
 
 ```bash
